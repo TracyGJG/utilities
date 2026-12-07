@@ -108,24 +108,6 @@ export function poller(interval, cycles, checkFn, actionFn) {
   return Interval;
 }
 
-export function sanatise(text, dom = _document) {
-  const div = dom.createElement('div');
-  div.textContent = text;
-  return div.innerHTML;
-}
-
-export function throttle(callback, delay = DEFAULT_DELAY) {
-  let timeout;
-  return (...args) => {
-    if (!timeout) {
-      timeout = setTimeout(() => {
-        callback(...args);
-        timeout = null;
-      }, delay);
-    }
-  };
-}
-
 export function reactivate(reactiveVar, initialValue, domContext = document) {
   const reactiveVariable = { _: true };
   const contents = [
@@ -158,4 +140,22 @@ export function reactivate(reactiveVar, initialValue, domContext = document) {
     });
     contents.forEach((content) => (content.textContent = val));
   }
+}
+
+export function sanatise(text, dom = _document) {
+  const div = dom.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+export function throttle(callback, delay = DEFAULT_DELAY) {
+  let timeout;
+  return (...args) => {
+    if (!timeout) {
+      timeout = setTimeout(() => {
+        callback(...args);
+        timeout = null;
+      }, delay);
+    }
+  };
 }

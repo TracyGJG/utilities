@@ -6,7 +6,6 @@
 - [modulo](#modulo)
 - [random](#random)
 - [roundBoundry](#roundBoundry)
-- [sum](#sum)
 
 - [Index](../README.md)
 
@@ -131,23 +130,3 @@ Facilitates rounding values to a stipluated boundry according to a stipulated ro
 ### Return Value
 
 A function that returns a value rounded in accordance with the supplied rounder function.
-
-## [sum](:#sum)
-
-Calculates the sum of all arguments supplied.
-
-### Parameters
-
-- ...nums: a (rest) array of numbers.
-
-### Return Value
-
-The sum of all the provided values.
-
-### Exceptions
-
-| Code |          Description          |
-| :--: | :---------------------------: |
-| E-NN | _Non-numeric value supplied._ |
-
----

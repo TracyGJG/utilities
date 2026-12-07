@@ -11,11 +11,11 @@
 - [sui](#sui)
 - [debounce](#debounce)
 - [checkElementsForDuplicateIds](#checkElements)
-- [throttle](#throttle)
 - [poller](#poller)
 - [mockTimeoutFunctions](#mocktimeoutfunctions)
 - [mockIntervalFunctions](#mockintervalfunctions)
 - [reactivate](#reactivate)
+- [throttle](#throttle)
 
 - [Index](../README.md)
 

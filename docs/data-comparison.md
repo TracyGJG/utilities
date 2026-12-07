@@ -2,7 +2,6 @@
 
 - [compareObjectByProperty](#compareobjectbyproperty)
 - [dataType](#datatype)
-- [duplicateObject](#duplicateobject)
 - [flattenObject](#flattenobject)
 - [isBase](#isbase)
 - [isEmptyObject](#isemptyobject)
@@ -59,18 +58,6 @@ Lowercase string representation of the type of data held in the variable. This i
 |       object       | array  | regexp |
 |        date        | error  |  set   |
 |        map         | symbol | bigint |
-
-## [duplicateObject](:#duplicateobject)
-
-Creates a renew object with the same structure of the input, containing copies of the primitive values and objects such as RegExp, Date and Function.
-
-### Parameters
-
-- obj: source object to be duplicated
-
-### Return Value
-
-A new object with the same structure as the input object and copies of the primitive values and more complicated objects.
 
 ## [flattenObject](:#flattenobject)
 
