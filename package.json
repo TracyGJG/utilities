@@ -8,8 +8,7 @@
     "test": "node --test",
     "watch": "node --test --watch",
     "coverage": "c8 node --test",
-    "coverage:ui": "npx http-server ./coverage -o lcov-report/",
-    "preinstall": "npx npm-force-resolutions"
+    "coverage:ui": "npx http-server ./coverage -o lcov-report/"
   },
   "keywords": [],
   "repository": {
@@ -27,22 +26,16 @@
   },
   "devDependencies": {
     "c8": "12.0.0",
-    "happy-dom": "21.0.4",
-    "npm-force-resolutions": "0.0.10"
-  },
-  "resolutions": {
-    "glob": "14.0.6",
-    "minimatch": "11.0.7",
-    "ws": "8.23.3"
+    "happy-dom": "21.0.4"
   },
   "overrides": {
     "c8@12.0.0": {
       "test-exclude": {
         ".": "8.0.0",
         "glob": {
-          ".": "14.0.6",
-          "minimatch": "11.0.7"
-        }
+          ".": "14.0.6"
+        },
+        "minimatch": "11.0.7"
       }
     }
   },
